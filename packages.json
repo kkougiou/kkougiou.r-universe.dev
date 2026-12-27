@@ -1,0 +1,30 @@
+[
+  {
+    "package": "bivrfexact",
+    "url": "https://github.com/kkougiou/bivrfexact"
+  },
+  {
+    "package": "fastnulls",
+    "url": "https://github.com/kkougiou/fastnulls"
+  },
+  {
+    "package": "fastrelief",
+    "url": "https://github.com/kkougiou/fastrelief"
+  },
+  {
+    "package": "fastbiodiv",
+    "url": "https://github.com/kkougiou/fastbiodiv"
+  },
+  {
+    "package": "fastesm",
+    "url": "https://github.com/kkougiou/fastesm"
+  },
+  {
+    "package": "fastcons",
+    "url": "https://github.com/kkougiou/fastcons"
+  },
+  {
+    "package": "esmverse",
+    "url": "https://github.com/kkougiou/esmverse"
+  }
+]
