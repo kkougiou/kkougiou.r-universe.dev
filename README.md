@@ -18,3 +18,5 @@ install.packages("esmverse", repos = c(
   "https://cloud.r-project.org"
 ))
 ```
+
+See the [ESM-verse hub](https://kkougiou.github.io/esmverse/) for documentation and tutorials.
